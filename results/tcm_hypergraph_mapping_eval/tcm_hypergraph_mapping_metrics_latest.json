@@ -1,0 +1,11 @@
+{
+  "n_examples": 106,
+  "n_tongue_tokens": 12,
+  "n_symptoms": 48,
+  "n_syndromes": 9,
+  "test_accuracy_mean": 0.9703703703703704,
+  "test_accuracy_std": 0.015616185976140168,
+  "test_macro_f1_mean": 0.9732307198973867,
+  "test_macro_f1_std": 0.0160010848828136,
+  "n_seeds": 10
+}

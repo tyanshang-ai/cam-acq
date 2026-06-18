@@ -1,0 +1,41 @@
+{
+  "config": {
+    "d": 64,
+    "k": 4,
+    "n_linear": 0,
+    "B": 8,
+    "N": 16000,
+    "seeds": [
+      42,
+      2024,
+      7
+    ]
+  },
+  "results": {
+    "random": {
+      "acc_mean": 0.5032916666666667,
+      "acc_std": 0.0015456030825826026,
+      "found_S_mean": 0.0
+    },
+    "marginal_MI": {
+      "acc_mean": 0.4980833333333334,
+      "acc_std": 0.004240594166963984,
+      "found_S_mean": 0.3333333333333333
+    },
+    "greedy_forward": {
+      "acc_mean": 0.502625,
+      "acc_std": 0.007746639056175689,
+      "found_S_mean": 1.0
+    },
+    "structure_aware": {
+      "acc_mean": 1.0,
+      "acc_std": 0.0,
+      "found_S_mean": 4.0
+    },
+    "oracle": {
+      "acc_mean": 1.0,
+      "acc_std": 0.0,
+      "found_S_mean": 4.0
+    }
+  }
+}

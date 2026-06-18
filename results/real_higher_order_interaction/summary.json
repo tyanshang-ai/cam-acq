@@ -1,0 +1,58 @@
+[
+  {
+    "name": "XOR-2 control (pairwise-detectable)",
+    "n": 6000,
+    "d_used": 12,
+    "max_synergy_bits": 0.9997202555107549,
+    "mean_pos_synergy_bits": 0.015502774238910031,
+    "frac_synergistic_pairs": 0.015151515151515152
+  },
+  {
+    "name": "parity-4 control (pairwise-INVISIBLE)",
+    "n": 6000,
+    "d_used": 12,
+    "max_synergy_bits": 0.0008385454991501895,
+    "mean_pos_synergy_bits": 0.00011684803022364995,
+    "frac_synergistic_pairs": 0.0
+  },
+  {
+    "name": "diabetes",
+    "n": 768,
+    "d_used": 8,
+    "max_synergy_bits": 0.01207557740160592,
+    "mean_pos_synergy_bits": 0.0029935768936579974,
+    "frac_synergistic_pairs": 0.07142857142857142
+  },
+  {
+    "name": "heart",
+    "n": 270,
+    "d_used": 13,
+    "max_synergy_bits": 0.020369125418927547,
+    "mean_pos_synergy_bits": 0.005611193293628779,
+    "frac_synergistic_pairs": 0.14102564102564102
+  },
+  {
+    "name": "ionosphere",
+    "n": 351,
+    "d_used": 24,
+    "max_synergy_bits": 0.12533684644655252,
+    "mean_pos_synergy_bits": 0.035051288319915996,
+    "frac_synergistic_pairs": 0.5253623188405797
+  },
+  {
+    "name": "credit-g",
+    "n": 1000,
+    "d_used": 7,
+    "max_synergy_bits": 0.004547376048287477,
+    "mean_pos_synergy_bits": 0.0015770654178667298,
+    "frac_synergistic_pairs": 0.0
+  },
+  {
+    "name": "monks-2",
+    "n": 601,
+    "d_used": 6,
+    "max_synergy_bits": 0.026669936579474918,
+    "mean_pos_synergy_bits": 0.00352085734565953,
+    "frac_synergistic_pairs": 0.13333333333333333
+  }
+]

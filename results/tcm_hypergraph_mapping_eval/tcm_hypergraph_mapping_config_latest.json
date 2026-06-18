@@ -1,0 +1,25 @@
+{
+  "data_root": "/Users/libaiying/Library/Mobile Documents/com~apple~CloudDocs/mac文件/老中医_国赛升级版/data/chinese_medicine_dataset",
+  "out_dir": "results/tcm_hypergraph_mapping_eval",
+  "model_path": "models/tcm_hypergraph/tcm_hypergraph_mapping.pt",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "epochs": 260,
+  "lr": 0.012,
+  "weight_decay": 0.0005,
+  "d_node": 64,
+  "d_olf": 32,
+  "n_layers": 2,
+  "dropout": 0.2,
+  "test_size": 0.25
+}
